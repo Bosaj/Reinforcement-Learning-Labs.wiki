@@ -1,5 +1,7 @@
 # Welcome to the Reinforcement-Learning-Labs Wiki
 
+**Live showcase:** <https://bosaj.github.io/Reinforcement-Learning-Labs/> (README and notebooks rendered on GitHub Pages)
+
 Comprehensive, production-grade documentation for `Reinforcement-Learning-Labs`.
 
 ## 🚀 Navigation
